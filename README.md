@@ -453,3 +453,11 @@ PRs are welcome. Key areas include:
 - Risk annotations, terminology consistency, and content denoising
 
 Contributions should ideally be verifiable, auditable, and helpful for Agents to reason and execute more robustly in real tasks.
+
+## Sponsored Advertisement · 赞助广告
+
+[![RunningHub API](assets/runninghub-sponsor-banner.png)](https://www.runninghub.ai/call-api?source=github)
+
+RunningHub API gives you access to 400+ AI models through a single API, including Seedance, Kling, MiniMax, Nano Banana, and Veo.
+
+[Test the API for free](https://www.runninghub.ai/call-api?source=github)
