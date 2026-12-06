@@ -100,6 +100,11 @@ After installing, the recommended order is simple: start from the master entry, 
 | Category Entry | [file-access-vuln](./skills/file-access-vuln/SKILL.md) | Upload, download, LFI, path control | File operations |
 | Category Entry | [business-logic-vuln](./skills/business-logic-vuln/SKILL.md) | Race conditions, pricing, workflow, state machines | Business process testing |
 
+
+## Companion MCP Vulnerability Feeds
+
+- [MITRE CVE AWG Records MCP](https://www.mcpstamp.com/free-servers/mitre-cve-awg-records-mcp/) - Free MCP server for querying official MITRE CVE records and affected version data.
+
 ## Complete Skill Index (102 Skills)
 
 ### Reconnaissance & Methodology
